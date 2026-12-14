@@ -12,6 +12,7 @@ CREATE TABLE orders (
     order_date DATE
 );
 
+
 INSERT INTO orders
 (order_id, customer_name, city, category, product, quantity, amount, order_date)
 VALUES
