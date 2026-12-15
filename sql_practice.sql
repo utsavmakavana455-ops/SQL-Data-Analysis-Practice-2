@@ -194,6 +194,7 @@ FROM orders
 GROUP BY city
 ORDER BY highest_order DESC;
 
+
 #Question 9: Rank every customer based on their total spending, with the highest spender receiving rank 1.
 
 SELECT
