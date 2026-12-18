@@ -91,13 +91,7 @@ SQL-Data-Analysis-Practice/
 ├── orders_100_rows.sql
 └── sql_practice_queries.sql
 ```
+Reviosn- top 10 quetion
 
-## Outcome
 
-This project helped strengthen my practical SQL skills and my ability to convert raw business data into meaningful insights.
-
-I am continuing to expand this project with more advanced SQL queries, including **CTEs, window functions, date analysis, and business reporting**.
-
-## Skills Demonstrated
-
-**SQL | MySQL | Data Analysis | Data Cleaning | Aggregation | Subqueries | Window Functions | Business Analysis**
+reL | Data Analysis | Data Cleaning | Aggregation | Subqueries | Window Functions | Business Analysis**
